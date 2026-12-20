@@ -62,6 +62,12 @@ Serverless AWS trust authority issuing **HMAC-SHA-256 credit-rating certificates
 
 `AWS` `KMS` `Lambda` `API Gateway` `Cognito` `DynamoDB` `S3` `CloudTrail`
 
+### [CTF Write-ups](https://github.com/rex216216/ctf-writeups)
+
+CTF write-ups covering methods, concepts, and flag locations. Currently features HKCERT CTF 2026 with Team T0460 (final rank 24) — 46 documents covering all **51 scoreboard achievements** (+ 2 station-local extras) across Unity/protocol reverse engineering, forensics, web exploitation, cryptography, AI security, and cloud — with more events to come.
+
+`CTF` `Reverse Engineering` `Forensics` `Web Security` `Cryptography` `AI Security` `Cloud`
+
 ## Experience
 
 - **Cybersecurity Intern (Post-Quantum Cryptography Research)** — HKUST ITSO · Jun–Aug 2026
