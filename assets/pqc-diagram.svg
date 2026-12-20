@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="Post-quantum SSH gateway testbed diagram">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111C2E"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.55"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22D3EE"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="420" fill="url(#bg)"/>
+  <rect width="800" height="420" fill="url(#grid)"/>
+
+  <text x="40" y="48" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">PQC SSH GATEWAY EVALUATION</text>
+  <text x="40" y="74" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="13">ML-KEM-768 · ML-DSA · OpenSSH OQS · latency, CPU, wire overhead</text>
+
+  <rect x="40" y="96" width="720" height="238" rx="12" fill="#0F172A" stroke="#1E293B"/>
+  <text x="60" y="122" fill="#22D3EE" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2">VIRTUALBOX NAT · 10.0.2.0/24</text>
+
+  <rect x="80" y="146" width="280" height="96" rx="8" fill="#111C2E" stroke="#22D3EE"/>
+  <text x="100" y="174" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Server VM · 10.0.2.3</text>
+  <text x="100" y="198" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="12">OQS OpenSSH · port 2222</text>
+  <text x="100" y="220" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="12">CPU + tshark capture</text>
+
+  <rect x="440" y="146" width="280" height="96" rx="8" fill="#111C2E" stroke="#34D399"/>
+  <text x="460" y="174" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">Client VM · 10.0.2.4</text>
+  <text x="460" y="198" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="12">benchmark + perf stat</text>
+  <text x="460" y="220" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="12">SSH KEX / handshake</text>
+
+  <path d="M360 194 H440" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="400" y="184" text-anchor="middle" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="11">SSH / KEX</text>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="80" y="266" width="200" height="46" rx="7" fill="#111C2E" stroke="#334155"/>
+    <text x="96" y="286" fill="#34D399" font-size="14" font-weight="700">+2.05%</text>
+    <text x="96" y="303" fill="#94A3B8" font-size="11">handshake latency</text>
+
+    <rect x="300" y="266" width="200" height="46" rx="7" fill="#111C2E" stroke="#334155"/>
+    <text x="316" y="286" fill="#22D3EE" font-size="14" font-weight="700">+1.95% / +6%</text>
+    <text x="316" y="303" fill="#94A3B8" font-size="11">CPU single / 50 concurrent</text>
+
+    <rect x="520" y="266" width="200" height="46" rx="7" fill="#111C2E" stroke="#334155"/>
+    <text x="536" y="286" fill="#34D399" font-size="14" font-weight="700">ML-DSA PKI</text>
+    <text x="536" y="303" fill="#94A3B8" font-size="11">chain verify OK</text>
+  </g>
+
+  <text x="40" y="372" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="12">Windows host → VirtualBox port forwarding · reproducible benchmark scripts in repo</text>
+  <text x="40" y="396" fill="#64748B" font-family="Arial, Helvetica, sans-serif" font-size="11">Lab result, not a production deployment — see README for limitations.</text>
+</svg>
