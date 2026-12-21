@@ -24,7 +24,7 @@ Updated: 20 December 2026
 
 **BEng in Computer Science with Extended Major in Artificial Intelligence** at **HKUST**, with a **Mathematics minor** — Class of 2028. Exchange at **Aalto University, Finland** (Spring 2027).
 
-I learn by building and breaking systems — post-quantum SSH gateways, CodeQL/Semgrep SAST, and serverless cloud security architecture. Currently at **HKUST ITSO** as a Cybersecurity Intern (PQC research) and SAST Engineer (part-time), and preparing for **CompTIA Security+**.
+I learn by building and breaking systems — post-quantum SSH gateways, CodeQL/Semgrep SAST, and serverless cloud security architecture. Previously at **HKUST ITSO** as a Cybersecurity Intern (PQC research) and SAST Engineer (part-time); currently preparing for **CompTIA Security+**.
 
 **Beyond security:** I enjoy anime, video games (especially FPS and racing games), and learning Japanese as a beginner. I also occasionally work through hands-on security labs, and I serve as the Publication and Promotion Secretary on the 2026–27 Executive Committee of the Computer Science and Engineering Students' Society, HKUSTSU (CSESS).
 
