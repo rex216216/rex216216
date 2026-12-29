@@ -12,11 +12,10 @@ Updated: 29 December 2026
 <p align="center">
   <a href="https://github.com/rex216216"><img src="https://img.shields.io/badge/GitHub-rex216216-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
   <a href="mailto:rexyeunghk2003@gmail.com"><img src="https://img.shields.io/badge/Email-rexyeunghk2003%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/rex216216/ctf-writeups"><img src="https://img.shields.io/badge/CTF-Write--ups-0F172A?style=flat-square" alt="CTF write-ups"></a>
 </p>
 
 <p align="center">
-  <b>Security engineering · AppSec · cloud</b> &nbsp;|&nbsp; PQC &nbsp;|&nbsp; AI security &nbsp;|&nbsp; CTF
+  <b>Security engineering · AppSec · cloud</b> &nbsp;|&nbsp; PQC &nbsp;|&nbsp; AI security
 </p>
 
 ---
@@ -25,7 +24,7 @@ Updated: 29 December 2026
 
 **BEng in Computer Science with Extended Major in Artificial Intelligence** at **HKUST**, with a **Mathematics minor** — Class of 2028. Exchange at **Aalto University, Finland** (Spring 2027).
 
-I learn by building and breaking systems — post-quantum SSH gateways, CodeQL/Semgrep SAST, and serverless cloud security architecture. Previously at **HKUST ITSO** as a Cybersecurity Intern (PQC research) and SAST Engineer (part-time); **CompTIA Security+** certified (SY0-701, Dec 2026).
+I learn by building and breaking systems — post-quantum SSH gateways, CodeQL/Semgrep SAST, and serverless cloud security architecture. Previously at **HKUST ITSO** as a Cybersecurity Intern (PQC research) and SAST Engineer (part-time).
 
 **Beyond security:** I enjoy anime, video games (especially FPS and racing games), and learning Japanese as a beginner. I also occasionally work through hands-on security labs, and I serve as the Publication and Promotion Secretary on the 2026–27 Executive Committee of the Computer Science and Engineering Students' Society, HKUSTSU (CSESS).
 
@@ -73,7 +72,7 @@ CTF write-ups covering methods, concepts, and flag locations. Currently features
 
 - **Cybersecurity Intern (Post-Quantum Cryptography Research)** — HKUST ITSO · Jun–Aug 2026
 - **SAST Engineer (Part-Time)** — HKUST ITSO · Sep–Nov 2026
-- **HKCERT CTF 2026** — Team Who Is Json (T0460) · 7th Tertiary Group · 24th overall qualifying round · [write-ups](https://github.com/rex216216/ctf-writeups/blob/main/hkcert-ctf-2026/README.md)
+- **HKCERT CTF 2026** — Team Who Is Json (T0460) · 7th Tertiary Group · 24th overall qualifying round
 
 ## Certifications
 
